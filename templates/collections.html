@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Collections | Janvi Bajpai Couture</title>
+    
+    <!-- 1. Google Fonts Link (फॉन्ट के लिए) -->
+    <link href="https://googleapis.com" rel="stylesheet">
+    
+    <!-- 2. Font Awesome Link (आइकॉन के लिए - यह सही लिंक है) -->
+    <link rel="stylesheet" href="https://cloudflare.com">
+    
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* स्मूथ स्क्रॉलिंग के लिए */
+        html { scroll-behavior: smooth; }
+        /* स्क्रॉल बार को सुंदर बनाने के लिए */
+        .collections-nav::-webkit-scrollbar { height: 3px; }
+        .collections-nav::-webkit-scrollbar-thumb { background: #d4af37; }
+    </style>
+    
+    <style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    body, html {
+        margin: 0;
+        padding: 0;
+        width: 100%;
+        height: 100%;
+    }
+</style>
+
+    
+</head>
+<body>
+<header style="
+    text-align: center; 
+    background: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)), url('{{ url_for('static', filename='titan.jpeg') }}'); 
+    background-size: cover; 
+    background-position: center; 
+    position: relative; 
+    min-height: 450px; /* ऊँचाई थोड़ी बढ़ा दी है ताकि इमेज अच्छी दिखे */
+    display: flex;
+    justify-content: center;
+    align-items: center;">
+    </header>
+    <!-- New Modern Collections Menu -->
+<div class="collections-nav-v2" style="
+    background: #fff; 
+    padding: 25px 0; 
+    border-top: 1px solid #f2f2f2; 
+    border-bottom: 1px solid #f2f2f2; 
+    margin-top: 10px;
+    position: sticky;
+    top: 0;
+    z-index: 999;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.02);
+">
+    
+    <div style="
+        max-width: 1100px; 
+        margin: 0 auto; 
+        display: flex; 
+        justify-content: center; 
+        align-items: center; 
+        gap: 35px; 
+        overflow-x: auto;
+        padding: 0 20px;
+        scrollbar-width: none; /* Firefox के लिए */
+    ">
+        <style>
+            /* मोबाइल पर स्क्रॉल बार छुपाने के लिए */
+            .collections-nav-v2 div::-webkit-scrollbar { display: none; }
+            
+            .nav-link-v2 {
+                text-decoration: none;
+                color: #1a1a1a;
+                font-size: 11px;
+                font-weight: 600;
+                letter-spacing: 2.5px;
+                text-transform: uppercase;
+                position: relative;
+                padding: 10px 0;
+                transition: color 0.3s ease;
+            }
+
+            .nav-link-v2::after {
+                content: '';
+                position: absolute;
+                width: 0;
+                height: 1.5px;
+                bottom: 0;
+                left: 0;
+                background-color: #d4af37;
+                transition: width 0.3s ease;
+            }
+
+            .nav-link-v2:hover {
+                color: #d4af37;
+            }
+
+            .nav-link-v2:hover::after {
+                width: 100%;
+            }
+
+            .nav-link-active {
+                color: #d4af37 !important;
+            }
+            .nav-link-active::after {
+                width: 100% !important;
+            }
+        </style>
+        
+        <a href="{{ url_for('bridal') }}" class="nav-link-v2 nav-link-active">Bridal</a>
+        <a href="{{ url_for('heritage') }}" class="nav-link-v2">Heritage</a>
+        <a href="{{ url_for('clothing') }}" class="nav-link-v2">Clothing</a>
+        <a href="{{ url_for('menswear') }}" class="nav-link-v2">Menswear</a>
+        <a href="{{ url_for('jewelry') }}#jewelry" class="nav-link-v2">Jewelry</a>
+        <a href="{{ url_for('lookbook') }}#accessories" class="nav-link-v2">Accessories</a>
+        <a href="{{ url_for('footwear') }}#footwear" class="nav-link-v2">Footwear</a>
+        <a href="{{ url_for('appointment') }}" class="nav-link-v2" style="border: 1px solid #d4af37; padding: 8px 15px; border-radius: 0;">Bespoke</a>
+    </div>
+</div>
+
+
+
+
+<!-- Welcome Section End -->
+
+
+    <div class="container" style="padding: 50px 0; background-color: #fffaf0;">
+
+    <!-- Section 1: Bridal Collection -->
+    <div style="margin-bottom: 80px; text-align: center;">
+        <img src="{{ url_for('static', filename='Untitled.jpeg') }}" alt="Bridal Wear" 
+             style="width: 50%; height: auto; border-radius: 15px; box-shadow: 0 10px 30px rgba(184, 134, 11, 0.2); margin-bottom: 30px; border: 1px solid #d4af37;">
+        <h2 style="color: #b8860b; text-transform: uppercase; letter-spacing: 4px; font-family: 'Playfair Display', serif;">ब्राइडल हेरिटेज <br><span style="font-size: 0.6em; color: #555;">(The Bridal Heritage)</span></h2>
+        <p style="font-size: 1.15em; line-height: 1.8; color: #444; max-width: 750px; margin: 20px auto; font-family: 'Georgia', serif;">
+            हमारी ब्राइडल रेंज पारंपरिक भारतीय कला और आधुनिक नज़ाकत का एक सुंदर मेल है। हर लहंगा और साड़ी असली रेशम, जरदोजी और हाथ की कढ़ाई से तैयार की जाती है।
+        </p>
+    </div>
+
+
+
+    <!-- Section 2: Festive Edit -->
+    <div style="margin-bottom: 80px; text-align: center;">
+        <img src="{{ url_for('static', filename='festive_edit.jpeg') }}" alt="Festive Wear" 
+             style="width: 50%; height: auto; border-radius: 15px; box-shadow: 0 10px 30px rgba(184, 134, 11, 0.2); margin-bottom: 30px; border: 1px solid #d4af37;">
+        <h2 style="color: #b8860b; text-transform: uppercase; letter-spacing: 4px; font-family: 'Playfair Display', serif;">उत्सव और चमक <br><span style="font-size: 0.6em; color: #555;">(The Festive Edit)</span></h2>
+        <p style="font-size: 1.15em; line-height: 1.8; color: #444; max-width: 750px; margin: 20px auto; font-family: 'Georgia', serif;">
+            त्योहारों के लिए खास तौर पर डिजाइन किए गए हमारे अनारकली और शरारा सेट्स। चटक रंग और हल्के फैब्रिक्स जो आपको उत्सव की भीड़ में सबसे अलग दिखाते हैं।
+        </p>
+    </div>
+
+    <!-- Section 3: Party & Reception Wear -->
+    <div style="margin-bottom: 80px; text-align: center;">
+        <img src="{{ url_for('static', filename='reception_wear.jpeg') }}" alt="Reception Wear" 
+             style="width: 50%; height: auto; border-radius: 15px; box-shadow: 0 10px 30px rgba(184, 134, 11, 0.2); margin-bottom: 30px; border: 1px solid #d4af37;">
+        <h2 style="color: #b8860b; text-transform: uppercase; letter-spacing: 4px; font-family: 'Playfair Display', serif;">ईवनिंग ग्रेस <br><span style="font-size: 0.6em; color: #555;">(Evening Grace)</span></h2>
+        <p style="font-size: 1.15em; line-height: 1.8; color: #444; max-width: 750px; margin: 20px auto; font-family: 'Georgia', serif;">
+            रिसेप्शन और कॉकटेल पार्टी के लिए हमारे डिजाइनर गाउन्स और कंटेंपरेरी साड़ियाँ। आधुनिक फैशन के साथ क्लासिक एलिगेंस का बेजोड़ संगम।
+        </p>
+    </div>
+
+</div>
+<!-- Collections Sub-Menu -->
+<div class="collections-nav" style="background: #fff; padding: 20px 0; border-bottom: 1px solid #f2f2f2; text-align: center;">
+    <div style="display: flex; justify-content: center; gap: 50px; flex-wrap: wrap;">
+        
+        <!-- 1. Clothing Item -->
+        <a href="#" style="text-decoration: none; color: #333; display: flex; flex-direction: column; align-items: center; transition: 0.3s;">
+            <div style="font-size: 24px; margin-bottom: 5px;">👗</div>
+            <span style="font-size: 11px; text-transform: uppercase; letter-spacing: 2px; font-weight: 600;">Clothing</span>
+        </a>
+
+        <!-- 2. Jewelry Item -->
+        <a href="#" style="text-decoration: none; color: #333; display: flex; flex-direction: column; align-items: center; transition: 0.3s;">
+            <div style="font-size: 24px; margin-bottom: 5px;">💎</div>
+            <span style="font-size: 11px; text-transform: uppercase; letter-spacing: 2px; font-weight: 600;">Jewelry</span>
+        </a>
+
+        <!-- 3. Bridal Special -->
+        <a href="#" style="text-decoration: none; color: #d4af37; display: flex; flex-direction: column; align-items: center; transition: 0.3s;">
+            <div style="font-size: 24px; margin-bottom: 5px;">👑</div>
+            <span style="font-size: 11px; text-transform: uppercase; letter-spacing: 2px; font-weight: 700;">Bridal</span>
+        </a>
+
+        <!-- 4. Accessories -->
+        <a href="#" style="text-decoration: none; color: #333; display: flex; flex-direction: column; align-items: center; transition: 0.3s;">
+            <div style="font-size: 24px; margin-bottom: 5px;">👜</div>
+            <span style="font-size: 11px; text-transform: uppercase; letter-spacing: 2px; font-weight: 600;">Accessories</span>
+        </a>
+
+        <!-- 5. Footwear -->
+        <a href="#" style="text-decoration: none; color: #333; display: flex; flex-direction: column; align-items: center; transition: 0.3s;">
+            <div style="font-size: 24px; margin-bottom: 5px;">👠</div>
+            <span style="font-size: 11px; text-transform: uppercase; letter-spacing: 2px; font-weight: 600;">Footwear</span>
+        </a>
+
+    </div>
+</div>
+
+
+</body>
+</html>

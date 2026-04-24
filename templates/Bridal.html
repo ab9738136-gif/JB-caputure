@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bridal Collection | Janvi Bajpai Couture</title>
+    
+    <!-- Google Fonts: Luxury Typography -->
+    <link href="https://googleapis.com" rel="stylesheet">
+    
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Montserrat', sans-serif;
+            background-color: #fffaf5;
+            color: #1a1a1a;
+            scroll-behavior: smooth;
+        }
+
+        /* 1. Header & Navigation */
+        header {
+            text-align: center;
+            background: #fff;
+            padding: 40px 0;
+            border-bottom: 1px solid #eee;
+        }
+        .brand-name {
+            font-family: 'Playfair Display', serif;
+            font-size: 3em;
+            letter-spacing: 10px;
+            margin: 0;
+            text-transform: uppercase;
+        }
+        .brand-sub {
+            letter-spacing: 5px;
+            color: #b8860b;
+            font-size: 0.9em;
+            text-transform: uppercase;
+        }
+
+        nav {
+            background: #1a1a1a;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            padding: 15px 0;
+        }
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+        }
+        nav ul li a {
+            text-decoration: none;
+            color: #fff;
+            text-transform: uppercase;
+            font-size: 12px;
+            letter-spacing: 2px;
+            font-weight: 400;
+            transition: 0.3s;
+        }
+        nav ul li a:hover {
+            color: #d4af37;
+        }
+
+        /* 2. Hero Section */
+        .bridal-hero {
+            height: 500px;
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('/static/images/bridal_banner.jpg') center/cover;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+        }
+        .bridal-hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 4em;
+            margin: 0;
+            font-weight: 400;
+            letter-spacing: 15px;
+        }
+
+        /* 3. Story Section */
+        .story-container {
+            max-width: 800px;
+            margin: -60px auto 80px;
+            background: white;
+            padding: 60px;
+            text-align: center;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.05);
+            border-top: 5px solid #d4af37;
+        }
+        .story-container h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.2em;
+            margin-bottom: 20px;
+        }
+        .story-container p {
+            line-height: 2;
+            color: #555;
+            font-style: italic;
+        }
+
+        /* 4. Product Gallery */
+        .gallery-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 40px;
+            padding: 0 20px;
+        }
+        .product-card {
+            text-align: center;
+            background: white;
+            padding-bottom: 20px;
+            border: 1px solid #f9f9f9;
+        }
+        .product-card img {
+            width: 100%;
+            height: 550px;
+            object-fit: cover;
+            transition: 0.5s;
+        }
+        .product-card img:hover {
+            transform: scale(1.02);
+        }
+        .product-card h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.4em;
+            margin: 20px 0 5px;
+        }
+        .product-card span {
+            color: #d4af37;
+            text-transform: uppercase;
+            font-size: 0.8em;
+            letter-spacing: 2px;
+        }
+
+        /* 5. CTA Section */
+        .cta-section {
+            text-align: center;
+            padding: 100px 20px;
+            background: #fff;
+        }
+        .btn-consult {
+            display: inline-block;
+            background: #1a1a1a;
+            color: white;
+            padding: 20px 50px;
+            text-decoration: none;
+            letter-spacing: 3px;
+            font-weight: bold;
+            text-transform: uppercase;
+            transition: 0.3s;
+        }
+        .btn-consult:hover {
+            background: #d4af37;
+        }
+
+        /* 6. Footer */
+        footer {
+            background: #111;
+            color: #888;
+            text-align: center;
+            padding: 60px 20px;
+        }
+        .footer-logo {
+            font-family: 'Playfair Display', serif;
+            color: #fff;
+            font-size: 1.5em;
+            letter-spacing: 5px;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<header style="
+    text-align: center; 
+    background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url('{{ url_for('static', filename='whife.jpeg') }}'); 
+    background-size: cover; 
+    background-position: center; 
+    position: relative; 
+    width: 100%;
+    /* लंबाई को यहाँ से बदलें (100vh हटाकर 450px किया गया है) */
+    height: 300px; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;">
+  </header>
+    <!-- Header -->
+    <header>
+        <h1 class="brand-name">JANVI BAJPAI</h1>
+        <div class="brand-sub">COUTURE</div>
+    </header>
+
+    <!-- Navbar -->
+    <nav>
+        <ul>
+            <li><a href="{{ url_for('index') }}">Home</a></li>
+            <li><a href="{{ url_for('collections') }}">Collections</a></li>
+            <li><a href="{{ url_for('bridal') }}" style="color: #d4af37;">Bridal</a></li>
+            <li><a href="{{ url_for('lookbook') }}">Lookbook</a></li>
+            <li><a href="{{ url_for('contact') }}">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Banner -->
+    <div class="bridal-hero">
+        <div style="font-size: 3em; color: #d4af37; margin-bottom: 10px;">𓍝</div>
+        <h1>The Bridal Suite</h1>
+        <p>"जहाँ सपने हकीकत बनते हैं"</p>
+    </div>
+
+    <!-- Our Story -->
+    <div class="story-container">
+        <h2>A Royal Legacy</h2>
+        <div style="width: 40px; height: 1px; background: #d4af37; margin: 20px auto;"></div>
+        <p>
+            "Janvi Bajpai Couture की दुल्हनें परंपरा और आधुनिकता का एक अनोखा संगम हैं। हमारे लहंगे सिर्फ कपड़े नहीं, बल्कि कला का एक उत्कृष्ट नमूना हैं, जिन्हें शुद्ध रेशम, मखमली मखमल और असली ज़रदोज़ी से सजाया गया है। हम आपके हर सपने को अपनी सुई और धागे से हकीकत का रूप देते हैं।"
+        </p>
+    </div>
+
+    <!-- Bridal Gallery -->
+    <div class="gallery-grid">
+        <div class="product-card">
+            <img src="/static/images/bridal_1.jpg" alt="Lehenga 1">
+            <h3>The Royal Crimson</h3>
+            <span>Handcrafted Zardosi</span>
+        </div>
+        <div class="product-card">
+            <img src="/static/images/bridal_2.jpg" alt="Lehenga 2">
+            <h3>Ivory Gold Radiance</h3>
+            <span>Pure Silk & Pearls</span>
+        </div>
+        <div class="product-card">
+            <img src="/static/images/bridal_3.jpg" alt="Lehenga 3">
+            <h3>Blushing Heritage</h3>
+            <span>Traditional Embroidery</span>
+        </div>
+    </div>
+
+    <!-- Booking CTA -->
+    <div class="cta-section">
+        <h3 style="font-family: 'Playfair Display', serif; font-size: 2em; margin-bottom: 30px;">Ready to create your masterpiece?</h3>
+        <a href="{{ url_for('appointment') }}" class="btn-consult">Book Your Appointment</a>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-logo">JANVI BAJPAI COUTURE</div>
+        <p>&copy; 2024. All Rights Reserved. Crafted for Timeless Elegance.</p>
+        <div style="margin-top: 20px;">
+            <a href="#" style="color: #888; text-decoration: none; margin: 0 10px;">Instagram</a>
+            <a href="#" style="color: #888; text-decoration: none; margin: 0 10px;">Facebook</a>
+        </div>
+    </footer>
+
+</body>
+</html>

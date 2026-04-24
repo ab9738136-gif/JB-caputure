@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <title>Heritage Collection | Janvi Bajpai Couture</title>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <style>
+        body { margin: 0; font-family: 'Montserrat', sans-serif; background: #fff; color: #1a1a1a; text-align: center; }
+        .hero { height: 400px; background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('/static/images/heritage_bg.jpg') center/cover; display: flex; flex-direction: column; justify-content: center; align-items: center; color: white; }
+        .icon { font-size: 4em; margin-bottom: 10px; color: #d4af37; }
+        .content { padding: 80px 20px; max-width: 800px; margin: 0 auto; }
+        h1 { font-family: 'Playfair Display', serif; font-size: 3.5em; letter-spacing: 8px; margin: 0; }
+        p { line-height: 2; font-size: 1.1em; font-style: italic; color: #555; }
+        .divider { width: 50px; height: 1px; background: #d4af37; margin: 30px auto; }
+    </style>
+</head>
+<body>
+   <header style="
+    text-align: center; 
+    background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('{{ url_for('static', filename='hadet.jpeg') }}'); 
+    background-size: 100% 100%; 
+    background-repeat: no-repeat;
+    background-position: center;
+    position: relative; 
+    width: 100%;
+    /* Height ko kam karne ke liye yahan badlav kiya gaya hai */
+    min-height: 300px; 
+    height: 350px; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-bottom: 2px solid #d4af37;">
+    
+    <div style="z-index: 5; text-align: center; padding: 15px;">
+        <h1 style="font-family: 'Cinzel', serif; font-size: 2.2em; color: white; letter-spacing: 6px; text-transform: uppercase; text-shadow: 2px 2px 10px rgba(0,0,0,0.8); margin: 0;">
+            Heritage Collection
+        </h1>
+        <div style="width: 40px; height: 1px; background: #d4af37; margin: 10px auto;"></div>
+        <p style="font-family: 'Playfair Display', serif; color: #d4af37; font-size: 1em; letter-spacing: 2px; font-style: italic;">
+            "A Legacy of Timeless Royalty"
+        </p>
+    </div>
+</header>
+
+
+
+
+   <div class="content" style="max-width: 1100px; margin: 80px auto; padding: 0 20px; text-align: center; background: #fffcf7;">
+    
+    <!-- Title & Divider -->
+    <h2 style="font-family: 'Cinzel', serif; font-size: 2.5em; letter-spacing: 8px; color: #1a1a1a; text-transform: uppercase;">The Soul of Tradition</h2>
+    <div class="divider" style="width: 100px; height: 2px; background: linear-gradient(to right, transparent, #d4af37, transparent); margin: 30px auto;"></div>
+    
+    <!-- Main Paragraph -->
+    <p style="font-family: 'Playfair Display', serif; font-size: 1.4em; font-style: italic; color: #444; line-height: 1.8; max-width: 850px; margin: 0 auto 40px;">
+        "हमारी हेरिटेज कलेक्शन उन कारीगरों को एक सलाम है जिन्होंने सदियों पुरानी कला को जीवित रखा है। भारी ज़रदोज़ी से लेकर बारीक हाथ की कढ़ाई तक, हर पीस एक ऐतिहासिक मास्टरपीस है।"
+    </p>
+
+    <!-- New Additional Paragraph -->
+    <p style="font-family: 'Montserrat', sans-serif; font-size: 1em; color: #777; letter-spacing: 1px; max-width: 750px; margin: 0 auto 60px; line-height: 1.6;">
+        Yeh collection sirf kapde nahi, balki ek bite huye shahi daur ki dharohar hai. Har ek motif aur har ek taanka hamari bhartiya sanskriti ki gehraai ko darshata hai. Humne koshish ki hai ki aap tak wahi shaan pahunche jo kabhi rajaon ke darbaron ki rounak hua karti thi.
+    </p>
+
+    <!-- Products Grid with Royal Frames -->
+    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin-top: 50px;">
+        <!-- Image 1 -->
+        <div style="border: 1px solid #d4af37; padding: 15px; background: #fff; box-shadow: 0 15px 35px rgba(0,0,0,0.05);">
+            <img src="/static/bintaz.jpeg" style="width: 100%; height: 500px; object-fit: cover; display: block;">
+            <p style="font-family: 'Cinzel', serif; margin-top: 15px; letter-spacing: 2px; color: #1a1a1a;">Vintage Zardosi Work</p>
+        </div>
+        
+        <!-- Image 2 -->
+        <div style="border: 1px solid #d4af37; padding: 15px; background: #fff; box-shadow: 0 15px 35px rgba(0,0,0,0.05);">
+            <img src="/static/royal.jpeg" style="width: 100%; height: 500px; object-fit: cover; display: block;">
+            <p style="font-family: 'Cinzel', serif; margin-top: 15px; letter-spacing: 2px; color: #1a1a1a;">Royal Heritage Silk</p>
+        </div>
+    </div>
+
+    <!-- Heritage Quote Bottom -->
+    <div style="margin-top: 80px; padding: 40px; border-top: 1px solid #eee;">
+        <h3 style="font-family: 'Cinzel', serif; font-size: 1.2em; letter-spacing: 4px; color: #d4af37;">Crafted for Eternity</h3>
+        <p style="font-family: 'Playfair Display', serif; font-size: 1.1em; color: #888; margin-top: 10px;">
+            Humein garv hai ki humari karigari aaj bhi usi purane jazbe ke saath ki jati hai.
+        </p>
+    </div>
+</div>
+
+<section style="padding: 60px 10%; background: #111; color: #888; text-align: left; border-top: 1px solid #333;">
+    <div style="max-width: 1100px; margin: 0 auto;">
+        
+        <!-- Heading -->
+        <h3 style="font-family: 'Cinzel', serif; color: #d4af37; letter-spacing: 3px; font-size: 1.2em; margin-bottom: 30px; text-transform: uppercase; text-align: center;">
+            Terms & Conditions
+        </h3>
+
+        <!-- T&C Content Grid -->
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; font-family: 'Playfair Display', serif; font-size: 0.9em; line-height: 1.6;">
+            
+            <!-- Point 1 -->
+            <div>
+                <h4 style="color: #d4af37; font-family: 'Cinzel', serif; font-size: 0.8em; letter-spacing: 2px; margin-bottom: 10px;">Custom Orders</h4>
+                <p>Sabhi custom-made orders (Bridal/Heritage) par kaam shuru hone ke baad cancel nahi kiya ja sakta. Har piece aapki measurement ke hisaab se banta hai.</p>
+            </div>
+
+            <!-- Point 2 -->
+            <div>
+                <h4 style="color: #d4af37; font-family: 'Cinzel', serif; font-size: 0.8em; letter-spacing: 2px; margin-bottom: 10px;">Craftsmanship</h4>
+                <p>Kyunki hamara har piece hath se banaya jata hai, isliye embroidery aur rangon mein halka sa badlav ho sakta hai, jo har piece ko anokha banata hai.</p>
+            </div>
+
+            <!-- Point 3 -->
+            <div>
+                <h4 style="color: #d4af37; font-family: 'Cinzel', serif; font-size: 0.8em; letter-spacing: 2px; margin-bottom: 10px;">Return Policy</h4>
+                <p>Luxury couture aur custom orders par return policy lagu nahi hoti. Hum sirf alterations (fitting) ki suvidha pradan karte hain.</p>
+            </div>
+
+            <!-- Point 4 -->
+            <div>
+                <h4 style="color: #d4af37; font-family: 'Cinzel', serif; font-size: 0.8em; letter-spacing: 2px; margin-bottom: 10px;">Delivery</h4>
+                <p>Heavy couture pieces ki delivery mein 4 se 8 hafte ka samay lag sakta hai. Emergency orders ke liye kripya pehle sampark karein.</p>
+            </div>
+
+        </div>
+
+        <!-- Privacy Note -->
+        <div style="margin-top: 40px; text-align: center; font-size: 0.8em; border-top: 1px solid #222; padding-top: 20px; opacity: 0.6;">
+            <p>Janvi Bajpai Couture aapki privacy ka samman karta hai. Hamara poora content aur designs copy karna kanoonan jurm hai.</p>
+        </div>
+
+    </div>
+</section>
+
+
+</body>
+</html>

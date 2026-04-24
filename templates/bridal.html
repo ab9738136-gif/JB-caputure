@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <title>Bridal Wear | Janvi Bajpai Couture</title>
+    <style>
+        body { margin: 0; font-family: 'Georgia', serif; background-color: #fffaf5; color: #1a1a1a; text-align: center; }
+        .hero { background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('static/wife.webp'); height: 300px; background-size: cover; color: white; display: flex; flex-direction: column; justify-content: center; align-items: center; }
+        .content { padding: 80px 20px; max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 3em; letter-spacing: 5px; margin: 0; }
+        .gold-line { width: 60px; height: 2px; background: #d4af37; margin: 20px auto; }
+        p { line-height: 1.8; font-size: 1.2em; font-style: italic; color: #444; }
+        .btn { display: inline-block; margin-top: 30px; padding: 15px 40px; background: #d4af37; color: white; text-decoration: none; font-weight: bold; border-radius: 2px; }
+    </style>
+</head>
+<body>
+
+<header style="
+    text-align: center; 
+    background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url('{{ url_for('static', filename='image_bf97a1ac.png') }}'); 
+    background-size: cover; 
+    background-position: center; 
+    position: relative; 
+    width: 100%;
+    /* लंबाई को यहाँ से बदलें (100vh हटाकर 450px किया गया है) */
+    height: 450px; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;">
+    
+    
+    <p> hello</p>
+   </header>
+    
+   <section style="padding: 40px 5%; background-color: #fffcf5;">
+    <h2 style="text-align: center; color: #8b0000; font-family: serif; font-size: 2.8rem; margin-bottom: 40px;">
+        The Royal Bridal Gallery
+    </h2>
+
+    <!-- ग्रिड कंटेनर -->
+    <div style="
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+        gap: 25px;
+        max-width: 1300px;
+        margin: 0 auto;
+    ">
+        
+        {% for item in collection %}
+        <div class="card" style="
+            background: white; 
+            border: 1px solid #e0d5c0; 
+            border-radius: 4px; 
+            overflow: hidden; 
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease;
+        ">
+            <!-- इमेज पाथ सीधे static से -->
+            <img src="{{ url_for('static', filename=item.file) }}" 
+                 alt="{{ item.name }}" 
+                 style="width: 100%; height: 380px; object-fit: cover; display: block;">
+            
+            <div style="padding: 15px; text-align: center;">
+                <p style="margin: 0; color: #555; font-size: 0.9rem; text-transform: uppercase; letter-spacing: 1px;">Bridal Wear</p>
+                <h3 style="margin: 5px 0; color: #8b0000; font-size: 1.2rem;">{{ item.name }}</h3>
+            </div>
+        </div>
+        {% endfor %}
+
+    </div>
+</section>
+
+
+
+
+
+</body>
+</html>

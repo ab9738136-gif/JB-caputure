@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jewelry & Accessories | Janvi Bajpai Couture</title>
+    <!-- Fonts & Icons -->
+    <link href="https://googleapis.com" rel="stylesheet">
+    
+    <style>
+        body { margin: 0; font-family: 'Montserrat', sans-serif; background: #fff; color: #1a1a1a; scroll-behavior: smooth; }
+        
+        /* Hero Section */
+        header {
+            text-align: center; 
+            background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.6)), url('{{ url_for('static', filename='htkhjj.jpeg') }}'); 
+            background-size: cover; 
+            background-position: center; 
+            height: 500px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+        }
+
+        /* Filter Section */
+        .filter-nav {
+            padding: 30px 0;
+            background: #fff;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            border-bottom: 1px solid #eee;
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+        }
+        .filter-nav a {
+            text-decoration: none;
+            color: #888;
+            font-size: 0.8em;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            transition: 0.3s;
+        }
+        .filter-nav a:hover { color: #d4af37; border-bottom: 1px solid #d4af37; }
+
+        /* Grid System */
+        .jewelry-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            padding: 60px 20px;
+            max-width: 1300px;
+            margin: 0 auto;
+        }
+
+        .jewelry-card {
+            background: #fff;
+            border: 1px solid #f2f2f2;
+            transition: 0.4s;
+            text-align: center;
+            padding-bottom: 25px;
+            overflow: hidden;
+        }
+        .jewelry-card:hover { transform: translateY(-10px); box-shadow: 0 15px 30px rgba(0,0,0,0.05); }
+        .jewelry-card img { width: 100%; height: 400px; object-fit: cover; }
+        .jewelry-card h3 { font-family: 'Playfair Display', serif; font-size: 1.4em; margin: 20px 0 10px; }
+        .jewelry-card p { font-size: 0.9em; color: #666; line-height: 1.6; padding: 0 20px; }
+        
+        .wa-inquiry {
+            display: inline-block;
+            margin-top: 15px;
+            color: #25D366;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 0.8em;
+            border: 1px solid #25D366;
+            padding: 8px 15px;
+            transition: 0.3s;
+        }
+        .wa-inquiry:hover { background: #25D366; color: white; }
+
+        /* Banner Section */
+        .promo-banner {
+            background: #1a1a1a;
+            color: #fff;
+            padding: 80px 20px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Hero Header -->
+   <!-- Hero Header -->
+<header style="
+    text-align: center; 
+    /* यहाँ filename को अपनी नई इमेज के नाम से बदलें */
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.6)), url('{{ url_for('static', filename='chori ka.jpeg') }}'); 
+    background-size: cover; 
+    background-position: center; 
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    width: 100%;
+    margin-top: 0;">
+    <div style="z-index: 5;">
+        <h2 style="font-family: 'Playfair Display', serif; font-size: 1.2em; letter-spacing: 5px; text-transform: uppercase; color: #d4af37;">Exclusive Collection</h2>
+        <h1 style="font-family: 'Playfair Display', serif; font-size: 3.5em; letter-spacing: 10px; margin: 10px 0;">TIMELESS BRILLIANCE</h1>
+        <div style="width: 60px; height: 1px; background: #d4af37; margin: 20px auto;"></div>
+        <p style="font-style: italic; font-size: 1.1em; letter-spacing: 2px;">"Crafted for Royalty, Designed for You"</p>
+    </div>
+</header>
+
+
+    <!-- Quick Navigation -->
+    <div class="filter-nav">
+        <a href="#necklaces">Necklaces</a>
+        <a href="#earrings">Earrings</a>
+        <a href="#bridal-sets">Bridal Sets</a>
+        <a href="#accessories">Accessories</a>
+    </div>
+
+    <!-- Main Grid -->
+    <div class="jewelry-grid">
+        
+        <!-- Piece 1 -->
+        <div class="jewelry-card">
+            <img src="/static/images/chori ka.jpeg" alt="Antique Polki Set">
+            <h3>The Heritage Polki</h3>
+            <p>शुद्ध कुंदन और अनकट डायमंड से बना यह चोकर आपके ब्राइडल लुक को मुकम्मल करता है।</p>
+            <a href="https://wa.me" class="wa-inquiry">Enquire on WhatsApp</a>
+        </div>
+
+        <!-- Piece 2 -->
+        <div class="jewelry-card">
+            <img src="/static/images/jewelry_2.jpg" alt="Diamond Choker">
+            <h3>Aurora Diamond Choker</h3>
+            <p>बारीक तराशे गए हीरों का यह आधुनिक सेट आपकी हर शाम को यादगार बना देगा।</p>
+            <a href="https://wa.me" class="wa-inquiry">Enquire on WhatsApp</a>
+        </div>
+
+        <!-- Piece 3 (Add New) -->
+        <div class="jewelry-card">
+            <img src="/static/images/j3.jpg" alt="Gold Jhumkas">
+            <h3>Mayura Gold Jhumkas</h3>
+            <p>22K सोने और बारीक मीनाकारी से बनी यह झुमकियाँ परंपरा का असली अहसास हैं।</p>
+            <a href="https://wa.me" class="wa-inquiry">Enquire on WhatsApp</a>
+        </div>
+
+        <!-- आप इसी तरह 20 बार 'jewelry-card' को कॉपी करके अपनी इमेजेज जोड़ सकते हैं -->
+    </div>
+
+    <!-- Promo Banner -->
+    <div class="promo-banner">
+        <h2 style="font-family: 'Playfair Display', serif; font-size: 2em; letter-spacing: 5px; color: #d4af37;">Bespoke Design Service</h2>
+        <p style="max-width: 600px; margin: 20px auto; opacity: 0.8; line-height: 1.8;">
+            क्या आप अपना खुद का डिज़ाइन बनवाना चाहते हैं? हमारे एक्सपर्ट्स के साथ मिलकर अपने सपनों के गहनों को हकीकत में बदलें।
+        </p>
+        <a href="/appointment" style="color: white; text-decoration: none; border-bottom: 1px solid #d4af37; padding-bottom: 5px; text-transform: uppercase; font-size: 0.8em; letter-spacing: 2px;">Book Consultation</a>
+    </div>
+
+    <!-- Inspiration Brands (Grayscale Section) -->
+    <div style="padding: 60px 20px; text-align: center; background: #fff;">
+        <p style="font-size: 0.7em; letter-spacing: 4px; color: #aaa; margin-bottom: 30px;">INSPIRED BY THE WORLD'S BEST</p>
+        <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 40px; opacity: 0.5; filter: grayscale(100%);">
+            <span style="letter-spacing: 3px;">CARTIER</span>
+            <span style="letter-spacing: 3px;">SABYASACHI</span>
+            <span style="letter-spacing: 3px;">TIFFANY & CO.</span>
+            <span style="letter-spacing: 3px;">BVLGARI</span>
+            <span style="letter-spacing: 3px;">TANISHQ</span>
+        </div>
+    </div>
+
+    <footer style="padding: 40px; text-align: center; background: #f9f9f9; border-top: 1px solid #eee;">
+        <p style="font-size: 0.8em; color: #999;">&copy; 2024 Janvi Bajpai Couture. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

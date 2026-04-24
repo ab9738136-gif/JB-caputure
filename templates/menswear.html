@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <title>Menswear | Janvi Bajpai Couture</title>
+    <style>
+        body { margin: 0; font-family: 'Montserrat', sans-serif; background: #1a1a1a; color: #fff; text-align: center; }
+        .hero { height: 400px; background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('/static/images/men_bg.jpg') center/cover; display: flex; flex-direction: column; justify-content: center; align-items: center; }
+        .icon { font-size: 4em; color: #d4af37; }
+        .content { padding: 80px 20px; max-width: 800px; margin: 0 auto; }
+        h1 { font-family: 'Playfair Display', serif; font-size: 3.5em; letter-spacing: 10px; color: #d4af37; }
+        p { line-height: 1.8; color: #ccc; font-size: 1.1em; letter-spacing: 1px; }
+        .cta-btn { display: inline-block; margin-top: 40px; padding: 15px 40px; border: 1px solid #d4af37; color: #d4af37; text-decoration: none; text-transform: uppercase; }
+    </style>
+</head>
+<body>
+
+<header style="
+    text-align: center; 
+    /* Overlay ko balance rakha hai */
+    background: linear-gradient(to right, rgba(0,0,0,0.6), rgba(0,0,0,0.2)), url('{{ url_for('static', filename='jada.jpeg') }}'); 
+    
+    /* Photo ko poora dikhane ke liye settings */
+    background-size: 95% 100%; 
+    background-repeat: no-repeat;
+    background-position: center;
+    
+    height: 350px; /* Height kam kar di gayi hai */
+    display: flex;
+    justify-content: flex-start; 
+    align-items: center;
+    padding-left: 5%; /* Text ko screen ke andar lane ke liye 5% rakha hai */
+    color: white;
+    border-bottom: 3px solid #d4af37;
+    position: relative;">
+
+    <div style="text-align: left; max-width: 400px; z-index: 5;">
+        <h2 style="font-family: 'Montserrat', sans-serif; font-size: 0.8em; letter-spacing: 4px; color: #d4af37; text-transform: uppercase; margin-bottom: 5px;">
+            The Gentleman's Edit
+        </h2>
+        <h1 style="font-family: 'Cinzel', serif; font-size: 2.5em; letter-spacing: 4px; margin: 0; line-height: 1.1; text-shadow: 2px 2px 10px rgba(0,0,0,0.7);">
+            REGAL <br> MENSWEAR
+        </h1>
+        <div style="width: 40px; height: 1px; background: #d4af37; margin: 15px 0;"></div>
+        <p style="font-family: 'Playfair Display', serif; font-style: italic; font-size: 1em; color: #eee; text-shadow: 1px 1px 5px rgba(0,0,0,0.5);">
+            "Sartorial excellence for the modern visionary."
+        </p>
+    </div>
+</header>
+
+<section style="padding: 60px 10%; background: #f9f9f9; display: flex; align-items: center; flex-wrap: wrap; gap: 40px;">
+    <!-- Image -->
+    <div style="flex: 1; min-width: 300px;">
+        <img src="/static/momo.jpeg" style="width: 100%; border: 1px solid #d4af37; padding: 10px; background: #fff;">
+    </div>
+
+    <!-- Text -->
+    <div style="flex: 1; min-width: 300px; text-align: left;">
+        <h3 style="font-family: 'Cinzel', serif; letter-spacing: 3px; color: #1a1a1a;">The Art of Bespoke</h3>
+        <p style="font-family: 'Playfair Display', serif; font-size: 1.1em; line-height: 1.8; color: #555; margin-top: 20px;">
+            "Har ek silai mein ek kahani hai. Hamara menswear collection sirf style nahi, balki purushon ke liye ek shahi pehchan hai. Behatreen fabric se lekar hath se bani buttons tak, hum har bariki ka dhyan rakhte hain."
+        </p>
+        <ul style="list-style: none; margin-top: 20px; font-family: 'Montserrat', sans-serif; font-size: 0.9em; color: #d4af37; letter-spacing: 1px;">
+            <li>✦ HAND-STITCHED PRECISION</li>
+            <li>✦ PREMIUM HERITAGE FABRICS</li>
+            <li>✦ CUSTOM TAILORED FITTING</li>
+        </ul>
+    </div>
+</section>
+
+
+   
+
+</body>
+</html>

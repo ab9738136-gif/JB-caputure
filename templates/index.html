@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Janvi Bajpai Couture | Luxury Fashion</title>
+    <style>
+        /* CSS styling for a luxury feel */
+        body {
+            font-family: 'Playfair Display', serif; /* Luxury font vibe */
+            margin: 0;
+            padding: 0;
+            background-color: #fffaf0; /* Soft ivory background */
+            color: #333;
+        }
+        header {
+            text-align: center;
+            padding: 50px 20px;
+            border-bottom: 1px solid #ddd;
+        }
+        h1 {
+            letter-spacing: 5px;
+            text-transform: uppercase;
+            font-size: 2.5em;
+            margin: 0;
+        }
+        nav {
+            margin-top: 20px;
+        }
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #555;
+            font-size: 0.9em;
+            text-transform: uppercase;
+        }
+        .hero {
+            height: 500px;
+            background-color: #e0e0e0; /* Placeholder color for your banner */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+        .container {
+            width: 80%;
+            margin: auto;
+            padding: 50px 0;
+        }
+        .collection-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .product-card {
+            background: white;
+            padding: 10px;
+            text-align: center;
+            border: 1px solid #eee;
+        }
+        .product-card img {
+            width: 100%;
+            height: auto;
+        }
+        footer {
+            background: #111;
+            color: white;
+            text-align: center;
+            padding: 30px;
+            margin-top: 50px;
+        }
+    </style>
+    
+    
+
+    
+</head>
+<body>
+ <!-- बॉडी और मार्जिन को रीसेट करने के लिए यह स्टाइल टैग सबसे ऊपर रखें -->
+<style>
+    body, html { margin: 0; padding: 0; width: 100%; }
+</style>
+
+<header style="
+    text-align: center; 
+    background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url('{{ url_for('static', filename='image_dae70bf5.png') }}'); 
+    background-size: cover; 
+    background-position: center; 
+    position: relative; 
+    width: 100%;
+    /* लंबाई को यहाँ से बदलें (100vh हटाकर 450px किया गया है) */
+    height: 300px; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;">
+    
+    <!-- यहाँ आपका कंटेंट आएगा -->
+    
+       
+    <!-- सुव्यवस्थित नेविगेशन मेनू (इमेज के बिल्कुल नीचे चिपका हुआ) -->
+    <nav class="navbar" style="
+        position: absolute; 
+        bottom: 0; 
+        left: 0; 
+        width: 100%; 
+        background: rgba(0, 0, 0, 0.6); 
+        backdrop-filter: blur(10px); 
+        padding: 20px 0; 
+        z-index: 10;
+        border-top: 1px solid rgba(255, 255, 255, 0.1);">
+
+        <ul class="nav-links" style="list-style: none; padding: 0; margin: 0; display: flex; justify-content: center; gap: 30px; flex-wrap: wrap;">
+            
+            <li><a href="{{ url_for('home') }}" style="text-decoration: none; color: #fff; text-transform: uppercase; font-size: 13px; letter-spacing: 2px; font-weight: 600;">Home</a></li>
+            <li><a href="{{ url_for('collections') }}" style="text-decoration: none; color: #fff; text-transform: uppercase; font-size: 13px; letter-spacing: 2px; font-weight: 600;">Collections</a></li>
+            
+            <!-- यहाँ 'Bridal' को छोटा करके 'bridal' कर दिया गया है (Python Route के हिसाब से) -->
+            <li><a href="{{ url_for('bridal') }}" style="text-decoration: none; color: #d4af37; text-transform: uppercase; font-size: 13px; letter-spacing: 2px; font-weight: 700;">Bridal Wear</a></li>
+            
+            <li><a href="{{ url_for('lookbook') }}" style="text-decoration: none; color: #fff; text-transform: uppercase; font-size: 13px; letter-spacing: 2px; font-weight: 600;">Lookbook</a></li>
+            <li><a href="{{ url_for('about') }}" style="text-decoration: none; color: #fff; text-transform: uppercase; font-size: 13px; letter-spacing: 2px; font-weight: 600;">About Us</a></li>
+            <li><a href="{{ url_for('contact') }}" style="text-decoration: none; color: #fff; text-transform: uppercase; font-size: 13px; letter-spacing: 2px; font-weight: 600;">Contact</a></li>
+            <li><a href="{{ url_for('appointment') }}" style="text-decoration: none; color: #fff; text-transform: uppercase; font-size: 13px; letter-spacing: 2px; font-weight: 600; border: 1px solid #d4af37; padding: 5px 12px; border-radius: 20px;">Book Appointment</a></li>
+
+        </ul>
+    </nav>
+</header>
+
+
+ <div class="container" style="padding: 50px 0;">
+    <h3 style="text-align:center; text-transform: uppercase; letter-spacing: 4px; color: #b8860b; margin-bottom: 50px;">Featured Collections</h3>
+    
+    <div class="collection-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; padding: 0 20px;">
+        
+        <!-- 1. Bridal Lehengas -->
+        <div class="product-card" style="text-align: center; background: #fff; padding: 15px; border-radius: 12px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); transition: 0.3s;">
+            <img src="{{ url_for('static', filename='Bridal Lehengas.jpeg') }}" 
+                 alt="Bridal Lehengas" 
+                 style="width:100%; height:400px; object-fit: cover; border-radius: 8px;">
+            <h4 style="margin-top: 20px; letter-spacing: 2px; text-transform: uppercase; font-size: 0.9em; color: #333;">Bridal Lehengas</h4>
+        </div>
+
+        <!-- 2. Evening Gowns -->
+        <div class="product-card" style="text-align: center; background: #fff; padding: 15px; border-radius: 12px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); transition: 0.3s;">
+            <img src="{{ url_for('static', filename='FGF.jpeg') }}" 
+                 alt="Evening Gowns" 
+                 style="width:100%; height:400px; object-fit: cover; border-radius: 8px;">
+            <h4 style="margin-top: 20px; letter-spacing: 2px; text-transform: uppercase; font-size: 0.9em; color: #333;">Evening Gowns</h4>
+        </div>
+
+        <!-- 3. Contemporary Sets -->
+        <div class="product-card" style="text-align: center; background: #fff; padding: 15px; border-radius: 12px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); transition: 0.3s;">
+            <img src="{{ url_for('static', filename='DFDFFF.jpeg') }}" 
+                 alt="Contemporary Sets" 
+                 style="width:100%; height:400px; object-fit: cover; border-radius: 8px;">
+            <h4 style="margin-top: 20px; letter-spacing: 2px; text-transform: uppercase; font-size: 0.9em; color: #333;">Contemporary Sets</h4>
+        </div>
+
+    </div>
+</div>
+
+<div class="container">
+
+    <!-- Section 1: Bridal Lehengas -->
+    <div style="margin-bottom: 60px; text-align: center;">
+        <img src="{{ url_for('static', filename='bri.jpeg') }}" alt="Bridal Lehenga" style="width: 50%; height: auto; border-radius: 15px; display: block; margin: 0 auto; border: 1px solid #ddd;">
+        <h2 style="color: #b8860b; margin-top: 20px;">दुल्हन का स्वप्न (The Bridal Dream)</h2>
+        <p style="font-size: 1.1em; line-height: 1.6; color: #555; max-width: 700px; margin: 10px auto;">
+            हाथ से बनी कढ़ाई और बारीक जरदोजी के काम के साथ हमारे लहंगे हर दुल्हन की खूबसूरती में चार चांद लगा देते हैं।
+        </p>
+    </div>
+
+          <!-- Section 2: Luxury Gowns -->
+    <div style="margin-bottom: 60px; text-align: center;">
+        <img src="{{ url_for('static', filename='GOUN 1.jpeg') }}" alt="Luxury Gown" style="width: 50%; height: auto; border-radius: 15px; display: block; margin: 0 auto; border: 1px solid #ddd;">
+        <h2 style="color: #b8860b; margin-top: 20px;">राजसी गाउन (Royal Evening Gowns)</h2>
+        <p style="font-size: 1.1em; line-height: 1.6; color: #555; max-width: 700px; margin: 10px auto;">
+            पार्टी और रिसेप्शन के लिए बेहतरीन कट्स और प्रीमियम फैब्रिक से तैयार किए गए आधुनिक गाउन्स।
+        </p>
+    </div>
+
+    <!-- Section 3: Anarkali -->
+    <div style="margin-bottom: 60px; text-align: center;">
+        <img src="{{ url_for('static', filename='anarkali.jpeg') }}" alt="Anarkali Suite" style="width: 50%; height: auto; border-radius: 15px; display: block; margin: 0 auto; border: 1px solid #ddd;">
+        <h2 style="color: #b8860b; margin-top: 20px;">क्लासिक अनारकली (Classic Anarkali)</h2>
+        <p style="font-size: 1.1em; line-height: 1.6; color: #555; max-width: 700px; margin: 10px auto;">
+            शाही घेरा और बेहतरीन फिटिंग, जो आपको हर महफिल में सबसे अलग और ग्रेसफुल लुक देती है।
+        </p>
+    </div>
+
+    <!-- Section 4: Indo-Western -->
+    <div style="margin-bottom: 60px; text-align: center;">
+        <img src="{{ url_for('static', filename='indo ki.jpeg') }}" alt="Indo Western" style="width: 50%; height: auto; border-radius: 15px; display: block; margin: 0 auto; border: 1px solid #ddd;">
+        <h2 style="color: #b8860b; margin-top: 20px;">फ्यूजन कलेक्शन (Indo-Western Fusion)</h2>
+        <p style="font-size: 1.1em; line-height: 1.6; color: #555; max-width: 700px; margin: 10px auto;">
+            भारतीय परंपरा और पश्चिमी आधुनिकता का अद्भुत संगम, जो आज की नारी के व्यक्तित्व को निखारता है।
+        </p>
+    </div>
+
+    <!-- Section 5: Saree -->
+    <div style="margin-bottom: 60px; text-align: center;">
+        <img src="{{ url_for('static', filename='qwertyu.jpeg') }}" alt="Designer Saree" style="width: 50%; height: auto; border-radius: 15px; display: block; margin: 0 auto; border: 1px solid #ddd;">
+        <h2 style="color: #b8860b; margin-top: 20px;">डिजाइनर साड़ियाँ (Designer Saree Collection)</h2>
+        <p style="font-size: 1.1em; line-height: 1.6; color: #555; max-width: 700px; margin: 10px auto;">
+            हल्के वजन और भारी लुक वाली हमारी साड़ियाँ आपके हर खास मौके को और भी हसीन बना देंगी।
+        </p>
+    </div>
+
+    <!-- Section 6: Accessories -->
+    <div style="margin-bottom: 60px; text-align: center;">
+        <img src="{{ url_for('static', filename='homema.jpeg') }}" alt="Accessories" style="width: 50%; height: auto; border-radius: 15px; display: block; margin: 0 auto; border: 1px solid #ddd;">
+        <h2 style="color: #b8860b; margin-top: 20px;">हस्तशिल्प एसेसरीज (Handcrafted Details)</h2>
+        <p style="font-size: 1.1em; line-height: 1.6; color: #555; max-width: 700px; margin: 10px auto;">
+            छोटी-छोटी बारीकियों पर हमारा खास ध्यान, जो आपके पहनावे को पूर्णता प्रदान करता है।
+        </p>
+    </div>
+
+    <!-- Section 7: Custom -->
+    <div style="margin-bottom: 60px; text-align: center;">
+        <img src="{{ url_for('static', filename='image_f4c20d41.png') }}" alt="Custom Design" style="width: 50%; height: auto; border-radius: 15px; display: block; margin: 0 auto; border: 1px solid #ddd;">
+        <h2 style="color: #b8860b; margin-top: 20px;">पर्सनलाइज्ड डिजाइन (Custom Made For You)</h2>
+        <p style="font-size: 1.1em; line-height: 1.6; color: #555; max-width: 700px; margin: 10px auto;">
+            आपकी कल्पना और हमारा हुनर—मिलकर बनाते हैं एक ऐसा मास्टरपीस जो सिर्फ आपके लिए बना है।
+        </p>
+    </div>
+
+</div>
+
+
+    <footer>
+        <p>&copy; 2026 JANVI BAJPAI COUTURE. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

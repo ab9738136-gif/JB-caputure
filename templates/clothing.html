@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fine Clothing | Janvi Bajpai Couture</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://googleapis.com" rel="stylesheet">
+    
+    <style>
+        body { margin: 0; font-family: 'Montserrat', sans-serif; background-color: #fff; color: #1a1a1a; }
+        
+        /* Hero Section */
+        .clothing-hero {
+            height: 400px;
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('/static/images/clothing_bg.jpg') center/cover;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+        }
+        .clothing-hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3.5em;
+            letter-spacing: 10px;
+            margin: 0;
+            text-transform: uppercase;
+        }
+
+        /* Content Section */
+        .container { max-width: 1200px; margin: 0 auto; padding: 80px 20px; text-align: center; }
+        .gold-divider { width: 50px; height: 2px; background: #d4af37; margin: 20px auto; }
+        .desc { max-width: 800px; margin: 0 auto 50px; line-height: 1.8; color: #555; font-style: italic; }
+
+        /* Product Grid */
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; }
+        .card { background: #fff; padding-bottom: 20px; border: 1px solid #f2f2f2; transition: 0.4s; }
+        .card:hover { transform: translateY(-5px); box-shadow: 0 10px 20px rgba(0,0,0,0.05); }
+        .card img { width: 100%; height: 400px; object-fit: cover; }
+        .card h3 { font-family: 'Playfair Display', serif; font-size: 1.4em; margin: 15px 0 5px; }
+        .card p { color: #b8860b; font-size: 0.9em; letter-spacing: 1px; text-transform: uppercase; }
+
+        /* WhatsApp Button */
+        .wa-btn {
+            display: inline-block;
+            margin-top: 50px;
+            padding: 15px 35px;
+            background: #1a1a1a;
+            color: white;
+            text-decoration: none;
+            letter-spacing: 2px;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+    </style>
+</head>
+<body>
+
+<header style="
+    text-align: center; 
+    /* Overlay thoda zyada kiya hai taaki bina border ke bhi text clear dikhe */
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.6)), url('{{ url_for('static', filename='clothing.jpeg') }}'); 
+    background-size: cover; 
+    background-position: center; 
+    position: relative; 
+    min-height: 400px; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-bottom: 2px solid #d4af37;">
+
+    <!-- Ab yahan koi background border ya box nahi hai -->
+    <div style="z-index: 5; padding: 20px;">
+        
+        <!-- Top Label -->
+        <h2 style="
+            font-family: 'Cinzel', serif; 
+            font-size: 0.85em; 
+            letter-spacing: 8px; 
+            text-transform: uppercase; 
+            color: #d4af37; 
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.9);">
+            A Legacy of Elegance
+        </h2>
+
+        <!-- Brand Name -->
+        <h1 style="
+            font-family: 'Cinzel', serif; 
+            font-size: 4.2em; 
+            letter-spacing: 15px; 
+            color: #fff; 
+            margin: 0; 
+            text-transform: uppercase;
+            font-weight: 400;
+            text-shadow: 3px 6px 15px rgba(0,0,0,0.8);">
+            JANVI BAJPAI
+        </h1>
+
+        <!-- Couture Title -->
+        <p style="
+            font-family: 'Cinzel', serif; 
+            font-size: 1.5em; 
+            letter-spacing: 25px; 
+            color: #d4af37; 
+            margin-top: 10px;
+            text-transform: uppercase;
+            margin-left: 25px; /* Spacing ko balance karne ke liye */
+            text-shadow: 2px 2px 5px rgba(0,0,0,0.7);">
+            COUTURE
+        </p>
+
+        <!-- Elegant Divider Line -->
+        <div style="
+            width: 150px; 
+            height: 1px; 
+            background: linear-gradient(to right, transparent, #d4af37, transparent); 
+            margin: 35px auto;">
+        </div>
+
+        <!-- Luxury Slogan -->
+        <p style="
+            font-family: 'Playfair Display', serif; 
+            font-style: italic; 
+            font-size: 1.5em; 
+            color: #fdfaf5; 
+            letter-spacing: 4px;
+            text-shadow: 2px 2px 8px rgba(0,0,0,1);">
+            "Where Every Stitch Tells a Royal Tale"
+        </p>
+    </div>
+</header>
+
+<section style="
+    display: flex; sdsdass.jpeg
+    align-items: center; 
+    justify-content: center; 
+    flex-wrap: wrap; 
+    padding: 80px 8%; 
+    background-color: #fcfaf5; /* Soft Ivory Background */
+    min-height: 90vh;
+    gap: 60px;">
+
+    <!-- Left: Artistic Image Frame -->
+    <div style="flex: 1; min-width: 350px; position: relative;">
+        <!-- Main Image -->
+        <div style="position: relative; z-index: 2; overflow: hidden; border-radius: 200px 200px 0 0; border: 8px solid #fff; box-shadow: 0 20px 40px rgba(0,0,0,0.1);">
+            <img src="{{ url_for('static', filename='sdsdass.jpeg') }}" alt="Janvi Bajpai Couture" style="
+                width: 100%; 
+                height: 700px; 
+                object-fit: cover;
+                display: block;">
+        </div>
+        <!-- Decorative Gold Element -->
+        <div style="
+            position: absolute; 
+            bottom: -30px; 
+            left: -30px; 
+            width: 150px; 
+            height: 150px; 
+            border: 2px solid #d4af37; 
+            z-index: 1;
+            border-radius: 50%;">
+        </div>
+    </div>
+
+    <!-- Right: Welcome Content -->
+    <div style="flex: 1; min-width: 350px; text-align: left;">
+        <h3 style="
+            font-family: 'Montserrat', sans-serif; 
+            font-size: 0.85em; 
+            letter-spacing: 6px; 
+            color: #d4af37; 
+            text-transform: uppercase; 
+            margin-bottom: 20px;
+            font-weight: 600;">
+            Est. 2024
+        </h3>
+
+        <h1 style="
+            font-family: 'Cinzel', serif; 
+            font-size: 3.8em; 
+            color: #1a1a1a; 
+            line-height: 1.1; 
+            margin-bottom: 25px;
+            font-weight: 400;">
+            Where Tradition <br> Meets <span style="font-style: italic; font-family: 'Playfair Display', serif;">Grandeur</span>
+        </h1>
+
+        <p style="
+            font-family: 'Playfair Display', serif; 
+            font-size: 1.25em; 
+            line-height: 1.8; 
+            color: #555; 
+            margin-bottom: 40px;
+            max-width: 500px;">
+            "Janvi Bajpai Couture mein hum sirf poshak nahi, balki ek shahi virasat bunte hain. Hamara har design bhartiya sanskriti aur adhunik luxury ka ek anmol sangam hai."
+        </p>
+
+        <!-- CTA Buttons -->
+        <div style="display: flex; gap: 20px;">
+            <a href="/clothing" style="
+                padding: 18px 45px; 
+                background: #1a1a1a; 
+                color: #d4af37; 
+                text-decoration: none; 
+                font-family: 'Cinzel', serif; 
+                font-size: 0.8em; 
+                letter-spacing: 2px; 
+                transition: 0.4s;
+                border: 1px solid #1a1a1a;">
+                View Collections
+            </a>
+            
+            <a href="/about" style="
+                padding: 18px 45px; 
+                background: transparent; 
+                color: #1a1a1a; 
+                text-decoration: none; 
+                font-family: 'Cinzel', serif; 
+                font-size: 0.8em; 
+                letter-spacing: 2px; 
+                border: 1px solid #1a1a1a;
+                transition: 0.4s;">
+                Our Story
+            </a>
+        </div>
+    </div>
+</section>
+
+
+
+
+      <div class="story-section" style="
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    flex-wrap: wrap; 
+    gap: 50px; 
+    padding: 80px 10%; 
+    background: #fdfaf5;">
+    
+    <!-- Image Wala Hissa -->
+    <div class="story-image" style="flex: 1; min-width: 300px;">
+        <img src="{{ url_for('static', filename='timeless.jpeg') }}" alt="Our Story" style="
+            width: 100%; 
+            height: auto; 
+            border: 1px solid #d4af37; 
+            padding: 10px; 
+            box-shadow: 20px 20px 0px #f4f1ea;">
+    </div>
+
+    <!-- Paragraph Wala Hissa -->
+    <div class="story-text" style="flex: 1; min-width: 300px; text-align: left;">
+        <h2 style="
+            font-family: 'Cinzel', serif; 
+            font-size: 2em; 
+            color: #1a1a1a; 
+            margin-bottom: 20px; 
+            letter-spacing: 3px;">
+           Timeless Silhouettes
+        </h2>
+        
+        <div style="width: 50px; height: 2px; background: #d4af37; margin-bottom: 30px;"></div>
+        
+        <p style="
+            font-family: 'Playfair Display', serif; 
+            font-size: 1.1em; 
+            line-height: 1.8; 
+            color: #555; 
+            margin-bottom: 20px; 
+            font-style: italic;">
+           "Kuch designs kabhi purane nahi hote. Humne bhartiya sanskriti ki mithaas ko makhmali fabric aur haseen rangon mein piroya hai. Yeh sirf kapde nahi, balki aane wali peedhiyon ke liye ek anmol virasat hai."
+    </p>
+        
+        <p style="
+            font-family: 'Playfair Display', serif; 
+            font-size: 1.1em; 
+            line-height: 1.8; 
+            color: #555;">
+            Behatreen karigari aur bariki se chune gaye fabrics hamari pehchan hain. Hum har ek stitch mein perfection aur har ek design mein shahi shaan ko pirote hain.
+        </p>
+    </div>
+</div>
+<section style="display: flex; align-items: center; flex-wrap: wrap; gap: 50px; padding: 60px 10%; background: #fff;">
+    <!-- Image Wala Hissa -->
+    <div class="story-image" style="flex: 1; min-width: 300px;">
+        <img src="{{ url_for('static', filename='regakh.jpeg') }}" alt="Our Story" style="
+            width: 100%; 
+            height: auto; 
+            border: 1px solid #d4af37; 
+            padding: 10px; 
+            box-shadow: 20px 20px 0px #f4f1ea;">
+    </div>
+    <div style="flex: 1; min-width: 300px;">
+        <h2 style="font-family: 'Cinzel', serif; font-size: 2.5em; letter-spacing: 5px; color: #1a1a1a; margin-bottom: 20px;">The Art of Regality</h2>
+    <div style="width: 80px; height: 1px; background: #d4af37; margin: 0 auto 30px;"></div>
+    <p style="font-family: 'Playfair Display', serif; font-style: italic; font-size: 1.2em; line-height: 1.8; color: #555; max-width: 800px; margin: 0 auto;">
+        "Hamara har ek dhaga shahi paramparaon ki yaad dilata hai. Janvi Bajpai Couture mein hum bariki se ki gayi karigari ko naye daur ke andaaz mein pesh karte hain, taaki aap har mauke par shahi mehsoos karein."
+    </p>
+    </div>
+</section>
+
+<section style="
+    height: auto; /* Height auto rakhein taaki image ke hisaab se adjust ho */
+    min-height: 400px;
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('{{ url_for('static', filename='bdruh.jpeg') }}'); 
+    background-size: contain; /* Image ko poora dikhane ke liye */
+    background-repeat: no-repeat; /* Image repeat na ho */
+    background-position: center; 
+    background-color: #1a1a1a; /* Side ki khali jagah ko fill karne ke liye dark color */
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    text-align: center; 
+    color: white;
+    width: 100%;
+    padding: 50px 0;"> <!-- Text ke liye thodi jagah -->
+
+    <div style="border: 1px solid #d4af37; padding: 40px; background: rgba(0,0,0,0.3); backdrop-filter: blur(2px);">
+        <h2 style="font-family: 'Cinzel', serif; letter-spacing: 5px; font-size: 2.5em; margin-bottom: 10px;">Bridal Masterpieces</h2>
+        <div style="width: 60px; height: 1px; background: #d4af37; margin: 15px auto;"></div>
+        <p style="font-family: 'Playfair Display', serif; letter-spacing: 2px; font-size: 1.2em; font-style: italic;">Shahi shaadiyon ke liye ek anmol chunav.</p>
+    </div>
+</section>
+
+
+
+<section style="display: flex; align-items: center; flex-wrap: wrap; gap: 50px; padding: 60px 10%; background: #fdfaf5;">
+    <div style="flex: 1; min-width: 300px; text-align: right;">
+        <h2 style="font-family: 'Cinzel', serif; letter-spacing: 4px; color: #1a1a1a;">Modern Silhouettes</h2>
+        <p style="font-family: 'Playfair Display', serif; line-height: 1.8; color: #666; margin-top: 20px;">
+            Naye zamane ki nari ke liye naye zamane ka couture. Light-weight fabrics aur intricate designs ka sangam.
+        </p>
+    </div>
+    <!-- Image Wala Hissa -->
+    <div class="story-image" style="flex: 1; min-width: 300px;">
+        <img src="{{ url_for('static', filename='fdfdfdf.jpeg') }}" alt="Our Story" style="
+            width: 100%; 
+            height: auto; 
+            border: 1px solid #d4af37; 
+            padding: 10px; 
+            box-shadow: 20px 20px 0px #f4f1ea;">
+    </div>
+</section>
+
+<section style="padding: 80px 15%; text-align: center; background: #fff;">
+    <!-- Image Wala Hissa -->
+    <div class="story-image" style="flex: 1; min-width: 300px;">
+        <img src="{{ url_for('static', filename='ramji.jpeg') }}" alt="Our Story" style="
+            width: 100%; 
+            height: auto; 
+            border: 1px solid #d4af37; 
+            padding: 10px; 
+            box-shadow: 20px 20px 0px #f4f1ea;">
+    </div>
+    <h3 style="font-family: 'Cinzel', serif; letter-spacing: 3px;">The Royal Step</h3>
+    <p style="font-family: 'Playfair Display', serif; max-width: 600px; margin: 20px auto; color: #777;">
+        Comfort aur style ka aisa mel jo sirf royalty ke liye bana hai.
+    </p>
+</section>
+
+<section style="display: flex; align-items: center; flex-wrap: wrap; padding: 60px 10%; background: #1a1a1a; color: #d4af37; overflow: hidden;">
+    <!-- Image Wala Hissa -->
+    <div class="story-image" style="flex: 1; min-width: 300px; max-width: 100%;">
+        <img src="{{ url_for('static', filename='modal.jpeg') }}" alt="Our Story" style="
+            width: 100%; 
+            height: 500px; /* 'px' add kiya gaya hai */
+            object-fit: cover; /* Isse image frame ke bahar nahi jayegi aur stretch nahi hogi */
+            border: 1px solid #d4af37; 
+            padding: 10px; 
+            box-shadow: 10px 10px 0px rgba(244, 241, 234, 0.2); /* Shadow ka color halka kiya hai dark theme ke liye */
+            display: block;">
+    </div>
+
+    <div style="flex: 1; padding: 40px; min-width: 300px;">
+        <h2 style="font-family: 'Cinzel', serif; letter-spacing: 3px; font-size: 2.5em;">Art on Fabric</h2>
+        <div style="width: 50px; height: 2px; background: #d4af37; margin: 15px 0;"></div>
+        <p style="font-family: 'Playfair Display', serif; color: #fff; line-height: 1.8; margin-top: 15px; font-size: 1.1em;">
+            "Hamari har saree ek canvas hai. Hath se bani hui tasveerein aur barikiyaan jo aapko bheed se alag banati hain."
+        </p>
+    </div>
+</section>
+
+
+
+
+</body>
+</html>
